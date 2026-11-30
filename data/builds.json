@@ -3922,5 +3922,23 @@
     "url_fuente": "https://abibuilder.com/builds?weapons=akm",
     "otras_fuentes": null,
     "notas": "Importado automáticamente por GitHub Actions desde https://abibuilder.com/builds?weapons=akm."
+  },
+  {
+    "id": 219,
+    "arma": "AUG",
+    "clase": "Rifle de asalto",
+    "nivel": "Intermedia",
+    "precio_ref": 250000,
+    "precio_min": 250000,
+    "precio_max": 250000,
+    "etiqueta": "SLAPPY AUG",
+    "codigo": "Mod Gun-3fyXt9cERda9qP4hb",
+    "codigo_original": "3fyXt9cERda9qP4hb",
+    "estado": "Código detectado y revalidado automáticamente",
+    "fuente": "ABI Builder (Monitor diario)",
+    "fecha": "Agregado automáticamente · 2026-11-30",
+    "url_fuente": "https://abibuilder.com/builds?weapons=aug",
+    "otras_fuentes": null,
+    "notas": "Importado automáticamente por GitHub Actions desde https://abibuilder.com/builds?weapons=aug."
   }
 ]
